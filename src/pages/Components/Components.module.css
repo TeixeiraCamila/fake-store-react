@@ -1,0 +1,142 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.container h1 {
+  margin-bottom: 40px;
+  color: var(--color-black);
+}
+
+.section {
+  margin-bottom: 60px;
+}
+
+.section h2 {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--color-green);
+  color: var(--color-black);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+
+.item {
+  padding: 24px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+}
+
+.item h3 {
+  margin-bottom: 16px;
+  font-size: 14px;
+  color: #666;
+}
+
+.btnPrimary {
+  background-color: var(--color-green);
+  color: var(--color-white);
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.btnPrimary:hover {
+  opacity: 0.9;
+}
+
+.btnPrimary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btnSecondary {
+  background-color: var(--color-black);
+  color: var(--color-white);
+  padding: 12px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.btnOutline {
+  background-color: transparent;
+  color: var(--color-green);
+  padding: 12px 24px;
+  border: 2px solid var(--color-green);
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--color-green);
+}
+
+.inputError {
+  border-color: #e74c3c;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.inputGroup label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-black);
+}
+
+.error {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #e74c3c;
+}
+
+.rating {
+  font-size: 24px;
+  color: #f39c12;
+}
+
+.card {
+  width: 280px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cardImage {
+  width: 100%;
+  height: 200px;
+  background-color: #f5f5f5;
+}
+
+.cardContent {
+  padding: 16px;
+}
+
+.cardContent h3 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.cardContent p {
+  color: var(--color-green);
+  font-weight: 600;
+}
