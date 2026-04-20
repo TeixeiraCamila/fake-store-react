@@ -1,0 +1,47 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px 44px;
+  border-radius: 4px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  background-color: var(--color-green);
+  color: var(--color-white);
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.button:hover {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-green);
+  color: var(--color-green);
+}
+
+.button:hover .icon {
+  color: var(--color-green);
+}
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+.label {
+  text-align: center;
+}
+
+.disabled,
+.button:disabled {
+  background-color: #d6d6d6;
+  color: var(--color-black);
+  cursor: not-allowed;
+}
+
+.disabled .icon,
+.button:disabled .icon {
+  color: var(--color-black);
+}

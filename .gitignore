@@ -25,3 +25,7 @@ dist-ssr
 
 # Documentation
 PLAN.md
+*.pen
+
+# Design assets
+images/

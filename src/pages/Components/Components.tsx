@@ -1,5 +1,7 @@
+import Button from '../../components/common/Button/Button'
+import BigButton from '../../components/common/BigButton/BigButton'
 import styles from './Components.module.css';
-
+import { Armchair } from 'lucide-react';
 const Components = () => {
   return (
     <div className={styles.container}>
@@ -9,71 +11,34 @@ const Components = () => {
         <h2>Buttons</h2>
         <div className={styles.grid}>
           <div className={styles.item}>
-            <h3>Primary</h3>
-            <button className={styles.btnPrimary}>Button</button>
+            <h3>Property 1=Default</h3>
+            <Button variant="default">Button</Button>
           </div>
           <div className={styles.item}>
-            <h3>Secondary</h3>
-            <button className={styles.btnSecondary}>Button</button>
+            <h3>Property 1=hover</h3>
+            <Button variant="hover">Button</Button>
           </div>
           <div className={styles.item}>
-            <h3>Outline</h3>
-            <button className={styles.btnOutline}>Button</button>
-          </div>
-          <div className={styles.item}>
-            <h3>Disabled</h3>
-            <button className={styles.btnPrimary} disabled>Button</button>
-          </div>
-          <div className={styles.item}>
-            <h3>Loading</h3>
-            <button className={styles.btnPrimary} disabled>Loading...</button>
+            <h3>Property 1=disabled</h3>
+            <Button variant="disabled">Button</Button>
           </div>
         </div>
       </section>
 
       <section className={styles.section}>
-        <h2>Inputs</h2>
+        <h2>Big Buttons</h2>
         <div className={styles.grid}>
           <div className={styles.item}>
-            <h3>Default</h3>
-            <input type="text" className={styles.input} placeholder="Placeholder" />
+            <h3>Property 1=Default</h3>
+            <BigButton>Big Button</BigButton>
           </div>
           <div className={styles.item}>
-            <h3>With Label</h3>
-            <div className={styles.inputGroup}>
-              <label>Label</label>
-              <input type="text" className={styles.input} placeholder="Placeholder" />
-            </div>
+            <h3>Property 1=hover</h3>
+            <BigButton icon={Armchair} className={styles.bigButtonHover}>Big Button</BigButton>
           </div>
           <div className={styles.item}>
-            <h3>Error</h3>
-            <input type="text" className={`${styles.input} ${styles.inputError}`} placeholder="Error" />
-            <span className={styles.error}>Error message</span>
-          </div>
-        </div>
-      </section>
-
-      <section className={styles.section}>
-        <h2>Rating</h2>
-        <div className={styles.grid}>
-          <div className={styles.item}>
-            <h3>4.5 Stars</h3>
-            <div className={styles.rating}>★★★★☆</div>
-          </div>
-          <div className={styles.item}>
-            <h3>5 Stars</h3>
-            <div className={styles.rating}>★★★★★</div>
-          </div>
-        </div>
-      </section>
-
-      <section className={styles.section}>
-        <h2>Card</h2>
-        <div className={styles.card}>
-          <div className={styles.cardImage}></div>
-          <div className={styles.cardContent}>
-            <h3>Product Title</h3>
-            <p>$99.99</p>
+            <h3>Property 1=disabled</h3>
+            <BigButton disabled>Big Button</BigButton>
           </div>
         </div>
       </section>
