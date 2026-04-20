@@ -1,0 +1,44 @@
+.coupon {
+  display: flex;
+  align-items: center;
+  width: 401px;
+  height: 40px;
+}
+
+.input {
+  flex: 1;
+  height: 40px;
+  padding: 0 17px;
+  background-color: var(--color-white);
+  border: 1px solid #898989;
+  border-right: none;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  color: var(--color-black);
+  outline: none;
+}
+
+.input::placeholder {
+  color: #616161;
+}
+
+.input:focus {
+  border-color: var(--color-black);
+}
+
+.button {
+  width: 116px;
+  height: 40px;
+  background-color: #a8a8a8;
+  color: var(--color-white);
+  border: none;
+  border-radius: 0 4px 4px 0;
+  font-family: 'Roboto', sans-serif;
+  font-size: 17.65px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover {
+  background-color: #999999;
+}
