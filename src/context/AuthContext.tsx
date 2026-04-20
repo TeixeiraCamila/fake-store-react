@@ -2,6 +2,9 @@ import { createContext, useContext, useState, useEffect, ReactNode } from 'react
 import { authApi } from '../services/api'
 import type { User } from '../types'
 
+/**
+ * Tipos disponíveis no contexto de autenticação
+ */
 interface AuthContextType {
   user: User | null
   isAuthenticated: boolean
@@ -10,14 +13,25 @@ interface AuthContextType {
   logout: () => void
 }
 
+/**
+ * Contexto de autenticação - fornece estado global para login/logout
+ */
 const AuthContext = createContext<AuthContextType | undefined>(undefined)
 
+/**
+ * Chave para localStorage - armazena dados do usuário logado
+ */
 const STORAGE_KEY = 'fake-store-auth'
 
+/**
+ * Provider de autenticação
+ * Gerencia estado do usuário e comunicação com API
+ */
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [user, setUser] = useState<User | null>(null)
   const [isLoading, setIsLoading] = useState(true)
 
+  // Restaura sessão do localStorage ao iniciar
   useEffect(() => {
     const stored = localStorage.getItem(STORAGE_KEY)
     if (stored) {
@@ -31,6 +45,11 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     setIsLoading(false)
   }, [])
 
+  /**
+   * Realiza login via API DummyJSON
+   * @param username - nome de usuário
+   * @param password - senha do usuário
+   */
   const login = async (username: string, password: string) => {
     setIsLoading(true)
     try {
@@ -51,6 +70,9 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     }
   }
 
+  /**
+   * Realiza logout - remove dados do localStorage
+   */
   const logout = () => {
     setUser(null)
     localStorage.removeItem(STORAGE_KEY)
@@ -63,6 +85,11 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   )
 }
 
+/**
+ * Hook para acessar contexto de autenticação
+ * @returns objeto com user, isAuthenticated, isLoading, login, logout
+ * @throws Error se usado fora do AuthProvider
+ */
 export const useAuth = () => {
   const context = useContext(AuthContext)
   if (!context) {

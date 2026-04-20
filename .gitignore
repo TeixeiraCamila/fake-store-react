@@ -26,6 +26,8 @@ dist-ssr
 # Documentation
 PLAN.md
 *.pen
-
+.figma
+.sketch
+.fig
 # Design assets
 images/

@@ -1,0 +1,57 @@
+.page {
+  min-height: 100vh;
+  background-color: var(--color-white);
+}
+
+.main {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.hero {
+  text-align: center;
+  padding: 48px 0;
+}
+
+.hero h1 {
+  font-family: 'Avenir', sans-serif;
+  font-size: 48px;
+  color: var(--color-black);
+  margin-bottom: 16px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #666;
+}
+
+.products {
+  padding: 32px 0;
+}
+
+.products h2 {
+  font-family: 'Avenir', sans-serif;
+  font-size: 32px;
+  color: var(--color-black);
+  margin-bottom: 24px;
+}
+
+.loading,
+.error {
+  text-align: center;
+  padding: 48px;
+  font-size: 18px;
+  color: #666;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: flex-start;
+}

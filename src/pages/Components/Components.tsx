@@ -4,6 +4,7 @@ import Dropdown from '../../components/common/Dropdown/Dropdown.tsx'
 import BigButton from '../../components/common/BigButton/BigButton'
 import Coupon from '../../components/common/Coupon/Coupon'
 import Quantity from '../../components/common/Quantity/Quantity'
+import Header from '../../components/layout/Header/Header'
 import styles from './Components.module.css'
 import { Armchair } from 'lucide-react'
 
@@ -18,8 +19,10 @@ const categories = [
 
 const Components = () => {
   const [quantity, setQuantity] = useState(1)
+  const [cartCount] = useState(3)
   return (
     <div className={styles.container}>
+      <Header cartCount={cartCount} />
       <h1>Components Library</h1>
 
       <section className={styles.section}>
